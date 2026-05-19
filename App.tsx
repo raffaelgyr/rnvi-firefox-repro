@@ -6,12 +6,10 @@ import { StyleSheet, Text, View } from 'react-native'
 // Minimal glyph map — "home" from Material Icons (PUA codepoint).
 const glyphMap = { home: 0xe88a }
 const FONT_NAME = 'MaterialIcons'
-const FONT_URL =
-  'https://fonts.gstatic.com/s/materialicons/v143/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.ttf'
 
 // Load the font via expo-font directly — the same pattern an app would use
 // to manage font loading outside of @react-native-vector-icons.
-Font.loadAsync({ [FONT_NAME]: FONT_URL })
+Font.loadAsync({ [FONT_NAME]: require('./assets/MaterialIcons.ttf') })
 
 // Positional/string form of createIconSet (no `fontSource` option),
 // so the library's own dynamic-loading useEffect is a no-op.
